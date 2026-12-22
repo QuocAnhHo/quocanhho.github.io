@@ -1,0 +1,13 @@
+{
+  "name": "quoc-anh-ho-personal-site",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Quoc Anh Ho's personal website, research, projects and writing.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/serve.mjs",
+    "check": "node scripts/check.mjs"
+  }
+}

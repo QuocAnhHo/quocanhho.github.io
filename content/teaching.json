@@ -1,0 +1,54 @@
+{
+  "intro": "My teaching experience at the Australian National University includes graduate preparatory courses in econometrics and mathematical methods, teaching assistance, and sessional tutoring.",
+  "institution": "Crawford School of Public Policy, Australian National University",
+  "courses": [
+    {
+      "title": "IDEC7904 - Graduate Preparatory Econometrics",
+      "role": "Casual Lecturer",
+      "period": "2019-2020",
+      "summary": "Graduate preparatory econometrics teaching, including training sessions with R."
+    },
+    {
+      "title": "IDEC7902 - Graduate Preparatory Mathematical Methods",
+      "role": "Casual Lecturer",
+      "period": "2019-2020, 2022",
+      "summary": "Graduate preparatory teaching in mathematical methods."
+    },
+    {
+      "title": "IDEC8015 - Mathematical Methods in Applied Economics",
+      "role": "Teaching Assistant",
+      "period": "2020",
+      "summary": "Teaching assistance for mathematical methods in applied economics."
+    },
+    {
+      "title": "IDEC8011 - Master Research Essay",
+      "role": "Teaching Assistant",
+      "period": "2022",
+      "summary": "Teaching assistance for the Master Research Essay course."
+    },
+    {
+      "title": "IDEC8033 - Research Project",
+      "role": "Teaching Assistant",
+      "period": "2022",
+      "summary": "Teaching assistance for the Research Project course."
+    },
+    {
+      "title": "IDEC9024 - Economic Seminars",
+      "role": "Teaching Assistant",
+      "period": "2022",
+      "summary": "Teaching assistance for the Economic Seminars course."
+    },
+    {
+      "title": "IDEC8016 - Microeconomic Analysis and Policy",
+      "role": "Australia Awards Casual Sessional Tutor",
+      "period": "",
+      "summary": "Sessional tutoring in microeconomic analysis and policy."
+    },
+    {
+      "title": "IDEC8010 - Quantitative International Economics",
+      "role": "Australia Awards Casual Sessional Tutor",
+      "period": "",
+      "summary": "Sessional tutoring in quantitative international economics."
+    }
+  ]
+}

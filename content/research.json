@@ -1,0 +1,68 @@
+[
+  {
+    "id": "rice-infrastructure",
+    "type": "Journal article",
+    "year": 2026,
+    "title": "Economic Analysis of Infrastructure Investment and Break-Even Carbon Prices for Low-Water, Low-Emission Farming Techniques in Vietnam",
+    "authors": "Nhat-Mai Nguyen, Quoc Anh Ho, Thi Ha Lien Le, R. Quentin Grafton, Thang Nam Do, Khoi Dang and Long Chu",
+    "venue": "Australian Journal of Agricultural and Resource Economics",
+    "summary": "An economic assessment of water-saving rice farming and the infrastructure and financial barriers facing Vietnamese farmers.",
+    "url": "https://doi.org/10.1111/1467-8489.70141",
+    "doi": "10.1111/1467-8489.70141"
+  },
+  {
+    "id": "cbam-steel",
+    "type": "Journal article",
+    "year": 2024,
+    "title": "Carbon border adjustment mechanism, carbon pricing, and within-sector shifts: A partial equilibrium approach to Vietnam’s steel sector",
+    "authors": "Long Chu, Thang Nam Do, Thi Ha Lien Le, Quoc Anh Ho and Khoi Dang",
+    "venue": "Energy Policy, 193, 114293",
+    "summary": "Modelling how carbon border adjustments and domestic carbon pricing affect Vietnam’s steel industry and production technologies.",
+    "url": "https://doi.org/10.1016/j.enpol.2024.114293",
+    "doi": "10.1016/j.enpol.2024.114293"
+  },
+  {
+    "id": "cbam-vietnam",
+    "type": "Journal article",
+    "year": 2024,
+    "title": "The economic impacts of the European Union’s Carbon Border Adjustment Mechanism on developing countries: the case of Vietnam",
+    "authors": "Long Chu, Thang Nam Do, Loan Nguyen, Thi Ha Lien Le, Quoc Anh Ho, Khoi Dang and Minh Ta",
+    "venue": "Fulbright Review of Economics and Policy",
+    "summary": "Examining the implications of the European Union’s carbon border adjustment for a developing, export-oriented economy.",
+    "url": "https://doi.org/10.1108/FREP-03-2024-0011",
+    "doi": "10.1108/FREP-03-2024-0011",
+    "pdf": "https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/ba2c1a5b-c5bc-41ce-8b08-9d9ca8f39c7c/content"
+  },
+  {
+    "id": "phd-thesis",
+    "type": "Thesis",
+    "year": 2023,
+    "title": "Vietnam’s economic growth: The roles of labour productivity, structural change, and foreign direct investment",
+    "authors": "Quoc Anh Ho",
+    "venue": "PhD thesis, Australian National University",
+    "summary": "Research on the forces shaping Vietnam’s economic growth, with a focus on productivity, structural transformation and foreign investment.",
+    "url": "https://openresearch-repository.anu.edu.au/bitstreams/7f329b34-38a7-4f67-9e4b-5960cd692f89/download"
+  },
+  {
+    "id": "cbam-report",
+    "type": "Contributed work",
+    "year": 2023,
+    "title": "Carbon border adjustment mechanism impact assessment report for Vietnam",
+    "authors": "Research team contribution",
+    "venue": "Energy Transition Partnership for Southeast Asia",
+    "summary": "Contributor to the assessment of carbon border adjustment impacts in Vietnam, working with the AEMDA research team.",
+    "url": "https://www.energytransitionpartnership.org/wp-content/uploads/2024/06/20240318_Final-CBAM-Assessment-Report-final.pdf",
+    "credit": "Contributor"
+  },
+  {
+    "id": "vietnam-growth-report",
+    "type": "Contributed work",
+    "year": 2021,
+    "title": "A new model for Vietnam’s economic growth in 2021–2030 and vision to 2050: Quantitative assessment",
+    "authors": "Research team contribution",
+    "venue": "Australian Centre for International Agricultural Research · AGB/2020/122",
+    "summary": "Contributed data processing, literature synthesis and report writing. The report’s acknowledgements describe the research team’s individual contributions.",
+    "url": "https://www.aciar.gov.au/sites/default/files/2021-02/Final-report-AGB-2020-122.pdf",
+    "credit": "Data, literature synthesis & report writing"
+  }
+]
