@@ -1,15 +1,19 @@
 [
   {
     "slug": "vnstats",
-    "name": "VNStats",
+    "name": "vnstats.com",
     "subtitle": "Vietnam, through the data",
     "category": "Data platform",
     "description": "An independent platform for exploring Vietnam’s national and provincial statistics. Find datasets, compare provinces, and explore maps, rankings and trends.",
     "details": "Built around publicly available data from Vietnam’s National Statistics Office, VNStats brings a searchable statistics catalogue together with a provincial dashboard and downloadable data.",
-    "tags": ["Vietnam", "Open data", "Visualisation"],
+    "tags": [
+      "Vietnam",
+      "Open data",
+      "Visualisation"
+    ],
     "url": "http://vnstats.com/",
     "repository": "https://github.com/QuocAnhHo/Vietnam-socioeconomic-statistics",
-    "action": "Explore VNStats"
+    "action": "Explore vnstats.com"
   },
   {
     "slug": "vietnam-us-trade",
@@ -18,7 +22,11 @@
     "category": "Interactive report",
     "description": "A data story exploring Vietnam–US trade through interactive charts, economic context and source-linked analysis.",
     "details": "A scroll-driven report built with R, Quarto and D3, drawing on UN Comtrade, the US Census Bureau, Vietnam’s NSO, OECD, USTR and Federal Reserve sources.",
-    "tags": ["International trade", "R & Quarto", "D3"],
+    "tags": [
+      "International trade",
+      "R & Quarto",
+      "D3"
+    ],
     "url": "https://quocanhho.github.io/vietnam-us-trade/",
     "repository": "https://github.com/QuocAnhHo/vietnam-us-trade",
     "action": "Read the report"

@@ -4,13 +4,13 @@
   "courses": [
     {
       "title": "IDEC7904 - Graduate Preparatory Econometrics",
-      "role": "Casual Lecturer",
+      "role": "Lecturer",
       "period": "2019-2020",
       "summary": "Graduate preparatory econometrics teaching, including training sessions with R."
     },
     {
       "title": "IDEC7902 - Graduate Preparatory Mathematical Methods",
-      "role": "Casual Lecturer",
+      "role": "Lecturer",
       "period": "2019-2020, 2022",
       "summary": "Graduate preparatory teaching in mathematical methods."
     },
@@ -40,13 +40,13 @@
     },
     {
       "title": "IDEC8016 - Microeconomic Analysis and Policy",
-      "role": "Australia Awards Casual Sessional Tutor",
+      "role": "Australia Awards Sessional Tutor",
       "period": "",
       "summary": "Sessional tutoring in microeconomic analysis and policy."
     },
     {
       "title": "IDEC8010 - Quantitative International Economics",
-      "role": "Australia Awards Casual Sessional Tutor",
+      "role": "Australia Awards Sessional Tutor",
       "period": "",
       "summary": "Sessional tutoring in quantitative international economics."
     }

@@ -45,7 +45,7 @@
   },
   {
     "id": "cbam-report",
-    "type": "Contributed work",
+    "type": "Report",
     "year": 2023,
     "title": "Carbon border adjustment mechanism impact assessment report for Vietnam",
     "authors": "Research team contribution",
@@ -56,7 +56,7 @@
   },
   {
     "id": "vietnam-growth-report",
-    "type": "Contributed work",
+    "type": "Report",
     "year": 2021,
     "title": "A new model for Vietnam’s economic growth in 2021–2030 and vision to 2050: Quantitative assessment",
     "authors": "Research team contribution",
@@ -64,5 +64,105 @@
     "summary": "Contributed data processing, literature synthesis and report writing. The report’s acknowledgements describe the research team’s individual contributions.",
     "url": "https://www.aciar.gov.au/sites/default/files/2021-02/Final-report-AGB-2020-122.pdf",
     "credit": "Data, literature synthesis & report writing"
+  },
+  {
+    "id": "tonga-growth-jobs",
+    "type": "Contributed work",
+    "year": 2026,
+    "sortYear": 2026,
+    "title": "Shaping Tonga’s Tomorrow: Mobilizing the Private Sector for Growth and Jobs",
+    "venue": "World Bank · Country Growth and Jobs Report",
+    "summary": "Contributed data analysis and visualisation during a 2025 World Bank consultancy. The report was published in 2026.",
+    "url": "https://documents.worldbank.org/curated/en/099081926001526282",
+    "linkLabel": "World Bank report",
+    "credit": "Data analysis & visualisation"
+  },
+  {
+    "id": "eria-unctad-ntms",
+    "type": "Contributed work",
+    "year": "2024–2025",
+    "sortYear": 2025,
+    "title": "ERIA–UNCTAD Project on Updating Non-Tariff Measures (NTMs) in 16 East Asian Countries",
+    "venue": "Economic Research Institute for ASEAN and East Asia · UN Trade and Development",
+    "summary": "Contribution to Australia’s component of the project to update the ASEAN+6 database of non-tariff measures.",
+    "url": "https://unctad.org/meeting/eria-unctad-project-updating-non-tariff-measures-ntms-16-east-asian-countries",
+    "linkLabel": "Project overview",
+    "credit": "Australia component"
+  },
+  {
+    "id": "individual-deprivation-measure",
+    "type": "Contributed work",
+    "year": "2019–2020",
+    "sortYear": 2020,
+    "title": "Individual Deprivation Measure (IDM)",
+    "venue": "ANU College of Asia and the Pacific",
+    "summary": "Contribution to research on individual-level, gender-sensitive measurement of multidimensional poverty.",
+    "url": "https://asiapacific.anu.edu.au/content-centre/research/rethinking-poverty-measurement",
+    "linkLabel": "Project overview",
+    "credit": "Contributor"
+  },
+  {
+    "id": "vietnam-second-generation-fdi",
+    "type": "Contributed work",
+    "year": 2017,
+    "sortYear": 2017,
+    "title": "Vietnam’s Second Generation FDI Strategy",
+    "venue": "World Bank · Ministry of Planning and Investment, Vietnam",
+    "summary": "Contribution to work on Vietnam’s second-generation foreign direct investment strategy.",
+    "credit": "Contributor"
+  },
+  {
+    "id": "asean-foreign-investment-policy",
+    "type": "Contributed work",
+    "year": 2015,
+    "sortYear": 2015,
+    "title": "Foreign Investment Regulatory and Policy of ASEAN Countries",
+    "venue": "Ministry of Planning and Investment, Vietnam",
+    "summary": "Contribution to a review of foreign investment regulation and policy across ASEAN countries.",
+    "credit": "Contributor"
+  },
+  {
+    "id": "vietnam-25-years-fdi",
+    "type": "Contributed work",
+    "year": "2012–2013",
+    "sortYear": 2013,
+    "title": "Reviewing 25 Years of Foreign Direct Investment in Vietnam",
+    "venue": "Ministry of Planning and Investment, Vietnam",
+    "summary": "Contribution to the review of 25 years of foreign direct investment in Vietnam.",
+    "credit": "Contributor"
+  },
+  {
+    "id": "fdi-transfer-pricing",
+    "type": "Contributed work",
+    "year": 2011,
+    "sortYear": 2011,
+    "title": "Preventing and Diminishing Transfer Pricing in Foreign Investment",
+    "venue": "Ministry of Planning and Investment, Vietnam",
+    "summary": "Contribution to policy work on transfer pricing in foreign investment.",
+    "credit": "Contributor"
+  },
+  {
+    "id": "resolution-103-fdi",
+    "type": "Contributed work",
+    "year": 2013,
+    "sortYear": 2013,
+    "title": "Resolution 103/NQ-CP on Improving the Efficiency of FDI Attraction, Utilisation and Management",
+    "venue": "Government of Vietnam · 29 August 2013",
+    "summary": "Contribution to policy work associated with Resolution 103/NQ-CP on foreign direct investment.",
+    "url": "https://congbao.chinhphu.vn/tai-ve-van-ban-so-103-nq-cp-8119-4472?format=pdf",
+    "linkLabel": "Government resolution (Vietnamese PDF)",
+    "credit": "Contributor"
+  },
+  {
+    "id": "directive-1617-fdi",
+    "type": "Contributed work",
+    "year": 2011,
+    "sortYear": 2011,
+    "title": "Directive 1617/CT-TTg on Strengthening and Rectifying FDI Management",
+    "venue": "Prime Minister of Vietnam · 19 September 2011",
+    "summary": "Contribution to policy work associated with Directive 1617/CT-TTg on foreign direct investment management.",
+    "url": "https://chinhphu.vn/default.aspx?docid=151641&pageid=27160",
+    "linkLabel": "Government directive (Vietnamese)",
+    "credit": "Contributor"
   }
 ]

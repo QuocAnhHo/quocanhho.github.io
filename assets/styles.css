@@ -246,6 +246,32 @@ p{margin-bottom:18px}
 .teaching-entry .entry-heading{align-items:flex-start}
 .teaching-entry .year{padding-top:4px}
 @media(max-width:700px){.hero-copy h1{font-size:40px;letter-spacing:-1.4px}.teaching-section{grid-template-columns:1fr;gap:5px;padding-top:25px}.teaching-section-label h2{font-size:27px;margin-bottom:12px}.teaching-entry h3{font-size:17px}.teaching-entry .year{font-size:12px}}
+.profile-social{display:grid;grid-template-columns:repeat(2,max-content);gap:12px 22px}
+.family-websites{display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px;font-size:14px;margin-top:13px}
+.family-websites>span{font-size:12px;color:var(--muted)}
+.footer-inner{align-items:flex-start}
+.footer-links{max-width:430px;justify-content:flex-end}
+.footer-links .copyright{flex-basis:100%;text-align:right;margin-left:0}
+.background-intro{font-size:16px;color:var(--muted);max-width:700px;margin-bottom:29px;line-height:1.85}
+.background-columns{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:68px}
+.background-subheading{font-family:var(--serif);font-size:25px;font-weight:400;letter-spacing:-.4px;margin-bottom:23px}
+.education-row h4,.experience-row h4,.qualification h4{font-size:16px;line-height:1.6;font-weight:600;margin:0 0 4px}
+.study-period,.experience-period{font-size:13px;display:block;color:var(--blue);margin:5px 0;font-variant-numeric:tabular-nums}
+.professional-development{margin-top:25px;padding-top:25px;border-top:1px solid var(--line)}
+.qualification{margin-bottom:27px}
+.qualification>.year{display:block;margin-bottom:4px}
+.qualification p{font-size:16px;line-height:1.8;color:var(--muted);margin:5px 0 0}
+.qualification .qualification-institution{font-size:14px;color:#456587}
+.experience-row{display:flex;gap:16px;position:relative;padding:0 0 23px;align-items:baseline}
+.experience-row:not(:last-child):after{content:'';position:absolute;left:4px;top:23px;bottom:0;width:1px;background:var(--line)}
+.experience-row p{font-size:16px;color:var(--muted);line-height:1.8;margin:4px 0 0}
+.experience-row .experience-organisation{color:#456587;font-size:14px;font-weight:500}
+.experience-period{margin-top:0}
+.award-list li{padding:14px 0;align-items:flex-start}
+.award-list .year{white-space:normal;text-align:right;min-width:72px;max-width:96px;line-height:1.8;flex-shrink:0}
+.publication-year.year-range{font-family:var(--sans);font-size:13px;letter-spacing:-.3px;padding-top:24px;white-space:nowrap}
+@media(max-width:1000px){.background-columns{gap:35px}}
+@media(max-width:700px){.profile-social{gap:10px 15px;margin-top:11px}.location{margin-top:19px}.background-columns{grid-template-columns:1fr;gap:14px}.background-subheading{font-size:25px}.professional-development{margin-bottom:25px}.background-intro{margin-bottom:24px}.publication{grid-template-columns:1fr;gap:8px}.publication-year{font-family:var(--sans);font-size:15px;padding-top:0}.publication-year.year-range{font-size:14px;padding-top:0}.footer-links{justify-content:flex-start;max-width:none}.footer-links .copyright{text-align:left}.hobbies{gap:13px}.award-list li{gap:14px}}
 /* Core copy and interactive controls remain readable at every breakpoint. */
 .hero-copy>p:not(.eyebrow):not(.hero-name),.section-intro,.project-card p,.personal-note>p,.publication-summary,.project-detail-row p,.cv-entry p,.post-preview>p,.blog-aside p{font-size:16px}
 .button,.text-link,.source-link,.profile-social>a,.tags>span,.small-label,.filter-buttons>button,.search-field>input,.publication-links>a,.copy-citation,.hobbies>span,.aside-topics,.languages,.award-list li,.cv-section .tags>span{font-size:14px}

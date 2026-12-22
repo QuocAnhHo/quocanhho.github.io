@@ -8,7 +8,7 @@
   "orcid": "https://orcid.org/0009-0008-5573-4956",
   "introduction": [
     "I’m Quoc Anh Ho (Andy), an economist and data analyst based in Canberra. I use data, economic models and visualisation to explore policy questions and make complex information easier to understand.",
-    "I hold a PhD in Economics from the Australian National University. My experience spans government, academia, industry and international development, including work with the Pharmacy Guild of Australia, ANU, the World Bank, and Vietnam’s Foreign Investment Agency.",
+    "I currently work as an Economic Data Analyst at the Pharmacy Guild of Australia. I hold a PhD in Economics from the Australian National University, and my experience spans academia, government and international development, including ANU, the World Bank, UNCTAD–ERIA and Vietnam’s Foreign Investment Agency.",
     "Here, I share my research, the projects I’m building, and notes on economics, data and the things I learn along the way."
   ],
   "interests": [
@@ -17,47 +17,137 @@
     "Health economics",
     "Climate & environment"
   ],
-  "personal": "Away from economics and data, I enjoy photography, swimming and travelling. I’m also a football fan and a Manchester United supporter. I’ll share some of those interests here alongside my work.",
+  "personal": "Away from economics and data, I enjoy photography, sport, travel and creative projects. I’m a Manchester United supporter and like learning new things, from building LEGO to practising magic.",
   "hobbies": [
     "Photography",
     "Football · Manchester United",
     "Swimming",
-    "Travelling"
+    "Travelling",
+    "Gym",
+    "Reading",
+    "Making videos",
+    "Building LEGO",
+    "Learning magic"
   ],
   "education": [
     {
       "degree": "PhD in Economics",
       "institution": "Australian National University",
-      "year": "2023"
+      "year": "2018–2023"
     },
     {
       "degree": "Master of International and Development Economics",
       "institution": "Australian National University",
-      "year": "2015"
+      "year": "2013–2015"
     },
     {
       "degree": "Bachelor of Economics",
       "institution": "Foreign Trade University, Hanoi",
-      "year": "2009"
+      "year": "2005–2009"
     }
   ],
   "awards": [
     {
+      "name": "Nominee, Guild High Performance Leader of the Month",
+      "year": "February 2025"
+    },
+    {
       "name": "Endeavour Postgraduate Scholarship",
-      "year": "2018"
+      "year": "2018–2023"
     },
     {
       "name": "Australia Awards Scholarship",
       "year": "2013–2015"
     },
     {
+      "name": "Certificate of merit for outstanding performance, Foreign Investment Agency",
+      "year": "2011"
+    },
+    {
+      "name": "First prize, National High School Physics Competition",
+      "year": "2005",
+      "detail": "National competition for excellent high school students in physics."
+    },
+    {
       "name": "Odon Vallet Scholarship",
       "year": "2005"
     },
     {
-      "name": "First prize, National Physics Competition",
-      "year": "2005",
-      "detail": "Competition for gifted high school students"
+      "name": "Second prize, Thanh Hóa Provincial High School Physics Competition",
+      "year": "2004"
     }
+  ],
+  "linkedin": "https://www.linkedin.com/in/quoc-anh-ho/",
+  "youtube": "https://www.youtube.com/@Zoropurrs",
+  "familyWebsites": [
+    {
+      "name": "An Stories",
+      "url": "https://anhocbr.wixsite.com/an-stories"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Economic Data Analyst",
+      "organisation": "Pharmacy Guild of Australia",
+      "year": "2024–present",
+      "description": "Pharmaceutical and health data analysis, forecasting, industry reporting and visualisation."
+    },
+    {
+      "role": "Consultant",
+      "organisation": "World Bank Group",
+      "year": "2025",
+      "description": "Data analysis and visualisation for the Tonga Growth Study and Country Economic Memorandum."
+    },
+    {
+      "role": "Consultant",
+      "organisation": "UNCTAD / ERIA",
+      "year": "2024–2025",
+      "description": "Australia’s national component of the project updating non-tariff measures across 16 East Asian countries."
+    },
+    {
+      "role": "Research Officer, Lecturer & Teaching Assistant",
+      "organisation": "Australian National University",
+      "year": "2018–2025",
+      "description": "Economic research, data analysis and visualisation, and teaching in economics, econometrics, R and mathematical methods."
+    },
+    {
+      "role": "Member, Investment Experts’ Group",
+      "organisation": "Asia-Pacific Economic Cooperation (APEC)",
+      "year": "2016–2017",
+      "description": "Participation in APEC’s investment cooperation work."
+    },
+    {
+      "role": "Official",
+      "organisation": "Foreign Investment Agency, Vietnam",
+      "year": "2009–2018",
+      "description": "Foreign investment analysis, policy development, investment promotion and international cooperation."
+    }
+  ],
+  "professionalDevelopment": [
+    {
+      "title": "Investment Law I",
+      "qualification": "Certificate of course completion",
+      "institution": "University of Barcelona",
+      "year": "2017",
+      "detail": "Course within the Master of Laws in International Economic Law and Policy."
+    },
+    {
+      "title": "International Investment Agreements in the APEC Region",
+      "qualification": "Diploma certificate of completion",
+      "institution": "APEC, Proinversión and UNCTAD",
+      "year": "2011",
+      "detail": "Intensive training course jointly organised by APEC, Proinversión and UNCTAD."
+    }
+  ],
+  "hobbyIcons": [
+    "camera",
+    "ball",
+    "swim",
+    "globe",
+    "gym",
+    "book",
+    "video",
+    "blocks",
+    "magic"
   ]
 }

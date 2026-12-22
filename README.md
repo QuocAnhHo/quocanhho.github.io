@@ -18,7 +18,7 @@ Open **http://127.0.0.1:4173**. Rebuild and refresh after editing.
 
 | Content | File |
 | --- | --- |
-| Introduction, qualifications, awards, personal interests | `content/profile.json` |
+| Introduction, social and family links, career, education, professional development, awards and interests | `content/profile.json` |
 | Publications, thesis and contributed works | `content/research.json` |
 | VNStats and Vietnam–US trade links and descriptions | `content/projects.json` |
 | Courses, teaching roles and dates | `content/teaching.json` |
@@ -41,12 +41,15 @@ The workflow builds and checks the website and publishes **only `dist/`**. The s
 
 ## Content sources and review notes
 
-- Professional summary, education and awards: the supplied September 2025 CV, checked against older supplied CVs for historical details. No assumption is made that every listed role remains current in December 2026.
+- Professional summary: the supplied CVs, updated with career dates, study periods, awards and current Pharmacy Guild employment directly supplied by the owner. The national and provincial school physics awards are dated 2005 and 2004 respectively, as confirmed by the owner.
 - Teaching: course names and roles from the supplied September 2025 CV; historical dates and Australia Awards tutoring from the July 2023 CV. Undocumented tutoring dates are omitted.
 - Personal interests and preferred project links: directly supplied by the owner.
 - Portrait: the supplied `avatar.jfif`, copied as a JPEG to `assets/portrait.jpg`.
 - Publications: DOI publisher records and ANU institutional records. The 2026 rice-farming paper is published, and the 2024 Fulbright Review article is published despite its older CV entry saying submitted.
 - Research contributions are labelled separately from co-authored articles. The 2021 ACIAR report explicitly credits data processing, literature synthesis and report writing.
+- The original two contributed reports are now under Reports. Additional contributed works are owner-attested; linked source records establish the project or document identity. Older MPI items without a verified public URL are displayed without a link. The Tonga report was published in 2026, following the owner’s 2025 consultancy.
+- The journal listings omit author names; full author metadata is retained for the Copy citation action.
+- Barcelona and APEC course certificates are listed as Professional development, rather than full academic degrees or competitive awards.
 - VNStats and Vietnam–US trade descriptions: the owner’s public GitHub repository READMEs. The owner requested `http://vnstats.com/` as the preferred VNStats link.
 - Project illustrations are decorative artwork, not empirical charts or reported statistics.
 
