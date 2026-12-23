@@ -99,11 +99,11 @@ const projectsPage = `<section class="page-heading"><span class="eyebrow">Built 
 
 
 const teachingGroups = [
-  { title: 'Lecturing', role: 'Lecturer', description: 'Graduate preparatory teaching in econometrics and mathematical methods.' },
-  { title: 'Teaching assistance', role: 'Teaching Assistant', description: 'Supporting postgraduate economics courses, research projects and seminars.' },
-  { title: 'Sessional tutoring', role: 'Australia Awards Sessional Tutor', description: 'Economics tutoring through the Australia Awards program.' }
+  { title: 'Lecturing', role: 'Lecturer' },
+  { title: 'Teaching assistance', role: 'Teaching Assistant' },
+  { title: 'Sessional tutoring', role: 'Australia Awards Sessional Tutor' }
 ];
-const teachingPage = `<section class="page-heading"><span class="eyebrow">Economics, methods & learning</span><h1>Teaching<span class="accent">.</span></h1><p>${esc(teaching.intro)}</p><p class="teaching-institution">${esc(teaching.institution)}</p></section><div class="teaching-overview">${chips(['Econometrics & R', 'Mathematical methods', 'Applied economics', 'Research projects'])}</div>${teachingGroups.map(group => `<section class="teaching-section"><div class="teaching-section-label"><h2>${esc(group.title)}</h2><p>${esc(group.description)}</p></div><div class="teaching-entries">${teaching.courses.filter(course => course.role === group.role).map(course => `<article class="teaching-entry"><div class="entry-heading"><h3>${esc(course.title.replace(' - ', ' · '))}</h3>${course.period ? `<span class="year">${esc(course.period.replaceAll('-', '–'))}</span>` : ''}</div><p class="teaching-role">${esc(course.role)}</p><p>${esc(course.summary)}</p></article>`).join('')}</div></section>`).join('')}`;
+const teachingPage = `<section class="page-heading"><span class="eyebrow">Economics, methods & learning</span><h1>Teaching<span class="accent">.</span></h1><p>${esc(teaching.intro)}</p><p class="teaching-institution">${esc(teaching.institution)}</p></section><div class="teaching-overview">${chips(['Econometrics & R', 'Mathematical methods', 'Applied economics', 'Research projects'])}</div>${teachingGroups.map(group => `<section class="teaching-section"><div class="teaching-section-label"><h2>${esc(group.title)}</h2></div><div class="teaching-entries">${teaching.courses.filter(course => course.role === group.role).map(course => `<article class="teaching-entry"><div class="entry-heading"><h3>${esc(course.title.replace(' - ', ' · '))}</h3>${course.period ? `<span class="year">${esc(course.period.replaceAll('-', '–'))}</span>` : ''}</div><p class="teaching-role">${esc(course.role)}</p></article>`).join('')}</div></section>`).join('')}`;
 
 // Markdown is trusted, repository-authored content. Raw HTML is escaped by default.
 const inline = (value) => esc(value)
