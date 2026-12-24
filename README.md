@@ -1,6 +1,6 @@
 # Quoc Anh Ho · Personal website
 
-A light-mode personal website for **https://quocanhho.github.io/**, inspired by the simple academic layout of Gilliane De Gorostiza-Roudnitski’s site. Home, Blog, Research, Teaching and Projects are separate static pages. The CV is withheld while the owner updates it.
+A light-mode personal website for **https://quocanhho.github.io/**. Home, Blog, Research, Teaching and Projects are separate static pages.
 
 ## Preview locally
 
@@ -38,22 +38,6 @@ The welcome post is introductory draft copy written when setting up this site. R
 4. Push to `main`, or run **Publish personal website** from the Actions tab.
 
 The workflow builds and checks the website and publishes **only `dist/`**. The site URL is **https://quocanhho.github.io/**. Repository names for a user Pages site use the lowercase GitHub username.
-
-## Content sources and review notes
-
-- Professional summary: the supplied CVs, updated with career dates, study periods, awards and current Pharmacy Guild employment directly supplied by the owner. The national and provincial school physics awards are dated 2005 and 2004 respectively, as confirmed by the owner.
-- Teaching: course names and roles from the supplied September 2025 CV; historical dates and Australia Awards tutoring from the July 2023 CV. Undocumented tutoring dates are omitted.
-- Personal interests and preferred project links: directly supplied by the owner.
-- Portrait: the supplied `avatar.jfif`, copied as a JPEG to `assets/portrait.jpg`.
-- Publications: DOI publisher records and ANU institutional records. The 2026 rice-farming paper is published, and the 2024 Fulbright Review article is published despite its older CV entry saying submitted.
-- Research contributions are labelled separately from co-authored articles. The 2021 ACIAR report explicitly credits data processing, literature synthesis and report writing.
-- The original two contributed reports are now under Reports. Additional contributed works are owner-attested; linked source records establish the project or document identity. Older MPI items without a verified public URL are displayed without a link. The Tonga report was published in 2026, following the owner’s 2025 consultancy.
-- The journal listings omit author names; full author metadata is retained for the Copy citation action.
-- Barcelona and APEC course certificates are listed as Professional development, rather than full academic degrees or competitive awards.
-- VNStats and Vietnam–US trade descriptions: the owner’s public GitHub repository READMEs. The owner requested `http://vnstats.com/` as the preferred VNStats link.
-- Project illustrations are decorative artwork, not empirical charts or reported statistics.
-
-The portrait is published with the owner’s explicit permission. The CV PDF and its generation script are retained locally outside this publishing folder until the owner supplies an updated CV. Nothing in the original private CV folder is included in this repository. The build and checks exclude the withheld CV.
 
 ## Verification
 
