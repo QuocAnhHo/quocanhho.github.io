@@ -20,16 +20,14 @@
   ],
   "personal": "Away from economics and data, I enjoy photography, sport, travel and creative projects. I’m a Manchester United supporter and like learning new things, from building LEGO to practising magic.",
   "hobbies": [
-    "Photography",
     "Football · Manchester United",
+    "Gym",
     "Swimming",
     "Travelling",
-    "Gym",
+    "Photography",
     "Reading",
     "Chess",
-    "Harmonica",
-    "Building LEGO",
-    "Learning magic"
+    "Harmonica"
   ],
   "education": [
     {
@@ -142,15 +140,13 @@
     }
   ],
   "hobbyIcons": [
-    "camera",
     "ball",
+    "gym",
     "swim",
     "globe",
-    "gym",
+    "camera",
     "book",
     "chess",
-    "harmonica",
-    "blocks",
-    "magic"
+    "harmonica"
   ]
 }
