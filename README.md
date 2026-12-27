@@ -26,7 +26,7 @@ Open **http://127.0.0.1:4173**. Rebuild and refresh after editing.
 | Visual design | `assets/styles.css` |
 | Shared page templates | `scripts/build.mjs` |
 
-Add a blog post by copying `content/posts/welcome.md` to a new `.md` file. Give it a unique lowercase, hyphenated `slug`. The date format is `YYYY-MM-DD`. The build creates the post page, blog listing, RSS feed and sitemap automatically. Supported Markdown: headings, paragraphs, bulleted lists, links, bold, italics, inline code, fenced code and simple blockquotes. For an image, put the file in `assets/posts/` and write `![description](../assets/posts/name.jpg "caption")` on its own line. Raw HTML is escaped. There is no online login or editor; posts are written in the repository and published when pushed.
+Add a blog post by copying `content/posts/welcome.md` to a new `.md` file. Give it a unique lowercase, hyphenated `slug`. The date format is `YYYY-MM-DD`. The build creates the post page, blog listing, RSS feed and sitemap automatically. Supported Markdown: headings, paragraphs, bulleted lists, links, bold, italics, inline code, fenced code and simple blockquotes. For an image, put the file in `assets/posts/` and write `![description](../assets/posts/name.jpg "caption")` on its own line. Images on consecutive lines are shown side by side. For a YouTube Short, write `!video[title](https://www.youtube.com/shorts/ID)` on its own line. Raw HTML is escaped. There is no online login or editor; posts are written in the repository and published when pushed.
 
 The welcome post is introductory draft copy written when setting up this site. Review or replace it in your own voice. Future-dated posts are published immediately; remove unfinished posts from `content/posts` until ready.
 

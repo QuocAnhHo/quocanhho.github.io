@@ -121,20 +121,31 @@ const inline = (value) => esc(value)
   .replace(/\[([^\]]+)\]\(([^\s)]+)\)/g, (match, label, href) => /^(https?:\/\/|mailto:|\.\.\/|\.\/|#|[\w-]+\.html)/.test(href) ? `<a href="${href}">${label}</a>` : label);
 function markdown(source) {
   const blocks = [];
-  let paragraph = [], list = [], code = null;
+  let paragraph = [], list = [], code = null, previousLine = '';
   const flush = () => {
     if (paragraph.length) blocks.push(`<p>${inline(paragraph.join(' '))}</p>`);
     if (list.length) blocks.push(`<ul>${list.map(item => `<li>${inline(item)}</li>`).join('')}</ul>`);
     paragraph = []; list = [];
   };
   for (const line of source.trim().split(/\r?\n/)) {
+    const afterImage = previousLine.startsWith('![');
+    previousLine = line;
     if (line.startsWith('```')) { flush(); if (code !== null) { blocks.push(`<pre><code>${esc(code.join('\n'))}</code></pre>`); code = null; } else code = []; continue; }
     if (code !== null) { code.push(line); continue; }
     if (!line.trim()) { flush(); continue; }
     const heading = line.match(/^(#{1,4})\s+(.+)/);
     if (heading) { flush(); const level = Math.max(2, heading[1].length); blocks.push(`<h${level}>${inline(heading[2])}</h${level}>`); continue; }
     const image = line.match(/^!\[([^\]]*)\]\((\.\.\/assets\/[\w./-]+)(?:\s+"([^"]*)")?\)$/);
-    if (image) { flush(); blocks.push(`<figure><img src="${image[2]}" alt="${esc(image[1])}" loading="lazy">${image[3] ? `<figcaption>${esc(image[3])}</figcaption>` : ''}</figure>`); continue; }
+    if (image) {
+      flush();
+      const figure = `<figure><img src="${image[2]}" alt="${esc(image[1])}" loading="lazy">${image[3] ? `<figcaption>${esc(image[3])}</figcaption>` : ''}</figure>`;
+      // Images on consecutive lines are shown side by side.
+      if (afterImage) blocks.push(`<div class="figure-row">${blocks.pop().replace(/^<div class="figure-row">|<\/div>$/g, '')}${figure}</div>`);
+      else blocks.push(figure);
+      continue;
+    }
+    const video = line.match(/^!video\[([^\]]+)\]\(https:\/\/(?:www\.)?youtube\.com\/shorts\/([\w-]+)\)$/);
+    if (video) { flush(); blocks.push(`<figure class="short-video"><iframe src="https://www.youtube-nocookie.com/embed/${video[2]}" title="${esc(video[1])}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption><a href="https://www.youtube.com/shorts/${video[2]}">Watch on YouTube</a></figcaption></figure>`); continue; }
     if (line.startsWith('- ')) { if (paragraph.length) flush(); list.push(line.slice(2)); continue; }
     if (list.length) flush();
     if (line.startsWith('> ')) { flush(); blocks.push(`<blockquote>${inline(line.slice(2))}</blockquote>`); continue; }
