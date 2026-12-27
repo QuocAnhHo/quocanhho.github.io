@@ -133,6 +133,8 @@ function markdown(source) {
     if (!line.trim()) { flush(); continue; }
     const heading = line.match(/^(#{1,4})\s+(.+)/);
     if (heading) { flush(); const level = Math.max(2, heading[1].length); blocks.push(`<h${level}>${inline(heading[2])}</h${level}>`); continue; }
+    const image = line.match(/^!\[([^\]]*)\]\((\.\.\/assets\/[\w./-]+)(?:\s+"([^"]*)")?\)$/);
+    if (image) { flush(); blocks.push(`<figure><img src="${image[2]}" alt="${esc(image[1])}" loading="lazy">${image[3] ? `<figcaption>${esc(image[3])}</figcaption>` : ''}</figure>`); continue; }
     if (line.startsWith('- ')) { if (paragraph.length) flush(); list.push(line.slice(2)); continue; }
     if (list.length) flush();
     if (line.startsWith('> ')) { flush(); blocks.push(`<blockquote>${inline(line.slice(2))}</blockquote>`); continue; }
