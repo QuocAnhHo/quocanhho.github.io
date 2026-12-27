@@ -27,13 +27,9 @@ Here’s how I made better use of it: I turned it into a dashboard with the help
 
 The Kindle only displays pictures. A Python script gets the forecast from [Open-Meteo](https://open-meteo.com/), works out the rest and draws the page. It runs for free on GitHub, so no computer has to stay on at home.
 
-The Kindle downloads the page over Wi-Fi, along with a small picture of the clock for each minute of the next six hours. The clock therefore keeps going if the connection drops for a while.
+The Kindle downloads the page over Wi-Fi, along with a small picture of the clock for each minute of the next twelve hours. The clock therefore keeps going if the connection drops for a while.
 
-It runs without a cable, and I charge it only when it needs it. I don’t know yet how long a charge lasts with the clock changing every minute.
-
-## The code
-
-If you have the same Kindle, you can start from [my code on GitHub](https://github.com/QuocAnhHo/kindle-dashboard). Give Claude the link and ask it to change the city, the second time zone and the quotes. A Kindle with a different screen size will need the layout adjusted too.
+It runs without a cable, and I charge it only when it needs it. In a first six-hour check, with the clock changing every minute, the battery fell from 84% to 80%. At that rate, a full charge would last about six days.
 
 ## How to make your own with Claude
 
@@ -74,9 +70,11 @@ Mine worked with [WinterBreak2](https://kindlemodding.org/jailbreaking/WinterBre
 
 Create a public repository and give Claude access to it. Then ask:
 
-> Upload the dashboard code and set up a GitHub Actions job that redraws the page every 30 minutes.
+> Upload the dashboard code and set up a GitHub Actions job that redraws the page.
 
 Anyone can see a public repository, so keep personal details such as appointments off the dashboard. Look at the Actions tab to check that the job runs, and start it by hand the first time.
+
+The job also needs a timer. GitHub has its own, but it never started for me, so I use a free site called [cron-job.org](https://cron-job.org/). It starts the job every 30 minutes. It needs a GitHub key to do that, so ask Claude to guide you through making one that works only for this repository. Never paste the key into a chat or a file.
 
 ### 5. Copy the files to the Kindle
 
@@ -89,3 +87,9 @@ Eject the Kindle, turn on Wi-Fi and open **Dashboard test** from the library. It
 Open **Dashboard**. The clock should change every minute. To get the normal Kindle back, hold the power button until it restarts.
 
 To run it without a cable, ask Claude to make the Kindle sleep between updates and show the battery level. Turning the clock off should make a charge last longer.
+
+## Add a page for your work
+
+You don’t have to stop at one page. You can ask Claude to add another that monitors data related to your work, and use the power button to move between the pages. Mine shows monthly prescription numbers from Australia’s Pharmaceutical Benefits Scheme (PBS), drawn from [public PBS statistics](https://www.pbs.gov.au/). A short press of the power button swaps it with the main dashboard. Tell Claude which numbers you follow and where they come from, and ask for a preview first. The page is drawn in a public repository, so use only data that you’re allowed to share.
+
+![A Kindle page titled PBS scripts, October 2026, with four headline figures blurred, a column chart of the last 13 months and two line charts](../assets/posts/kindle-dashboard-pbs-blurred.png "My second page, with the numbers blurred. The battery level here is an example.")
