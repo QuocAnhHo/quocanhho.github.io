@@ -233,6 +233,7 @@ p{margin-bottom:18px}
 .prose figure img{display:block;width:auto;max-width:min(100%,600px);height:auto;margin:0 auto;border:1px solid var(--line);border-radius:5px}
 .prose .figure-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;margin:32px 0}
 .prose .figure-row figure{margin:0}
+.prose .wide-video iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:5px;background:var(--soft)}
 .prose .short-video iframe{display:block;width:100%;max-width:340px;aspect-ratio:9/16;margin:0 auto;border:0;border-radius:5px;background:var(--soft)}
 .prose figcaption{font-size:14px;color:var(--muted);line-height:1.6;margin-top:10px}
 .article-footer{display:flex;justify-content:space-between;gap:20px;border-top:1px solid var(--line);padding-top:25px;margin-top:20px}

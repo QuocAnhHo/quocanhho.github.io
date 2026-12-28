@@ -146,6 +146,8 @@ function markdown(source) {
     }
     const video = line.match(/^!video\[([^\]]+)\]\(https:\/\/(?:www\.)?youtube\.com\/shorts\/([\w-]+)\)$/);
     if (video) { flush(); blocks.push(`<figure class="short-video"><iframe src="https://www.youtube-nocookie.com/embed/${video[2]}" title="${esc(video[1])}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption><a href="https://www.youtube.com/shorts/${video[2]}">Watch on YouTube</a></figcaption></figure>`); continue; }
+    const wideVideo = line.match(/^!video\[([^\]]+)\]\(https:\/\/youtu\.be\/([\w-]+)\)$/);
+    if (wideVideo) { flush(); blocks.push(`<figure class="wide-video"><iframe src="https://www.youtube-nocookie.com/embed/${wideVideo[2]}" title="${esc(wideVideo[1])}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption><a href="https://youtu.be/${wideVideo[2]}">Watch on YouTube</a></figcaption></figure>`); continue; }
     if (line.startsWith('- ')) { if (paragraph.length) flush(); list.push(line.slice(2)); continue; }
     if (list.length) flush();
     if (line.startsWith('> ')) { flush(); blocks.push(`<blockquote>${inline(line.slice(2))}</blockquote>`); continue; }
