@@ -3,6 +3,8 @@ title: A place for notes, ideas and things I’m building
 slug: welcome
 date: 2026-12-22
 category: Personal
+thumbnail: assets/portrait.jpg
+thumbnailAlt: Quoc Anh Ho visiting the Colosseum in Rome
 summary: A short introduction to this site, and what I plan to share here.
 ---
 

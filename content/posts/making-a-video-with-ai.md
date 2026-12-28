@@ -3,6 +3,8 @@ title: I was scared of AI. So I spent my Christmas holidays making a video with 
 slug: making-a-video-with-ai
 date: 2026-12-28
 category: Personal
+thumbnail: https://i.ytimg.com/vi/sveiDMpL5LA/maxresdefault.jpg
+thumbnailAlt: Thumbnail of my video about the US trade deficit with Vietnam
 summary: Learning something completely new to me: how to make a video with AI.
 ---
 

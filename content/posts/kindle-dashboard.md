@@ -3,6 +3,8 @@ title: Turning an old Kindle into a dashboard with Claude
 slug: kindle-dashboard
 date: 2026-12-27
 category: Projects
+thumbnail: assets/posts/kindle-dashboard-fridge.jpg
+thumbnailAlt: A Kindle dashboard on the fridge among travel magnets
 summary: My old Kindle now shows the time, weather, moon and Vietnamese lunar calendar. Here is how I made it with Claude, and how you can make your own.
 ---
 

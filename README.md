@@ -30,6 +30,15 @@ Add a blog post by copying `content/posts/welcome.md` to a new `.md` file. Give 
 
 The welcome post is introductory draft copy written when setting up this site. Review or replace it in your own voice. Future-dated posts are published immediately; remove unfinished posts from `content/posts` until ready.
 
+Each blog preview includes a clickable thumbnail. Choose it in the post's front matter (between the `---` lines):
+
+```yaml
+thumbnail: assets/posts/my-photo.jpg
+thumbnailAlt: A short description of the photo
+```
+
+Put your photo in `assets/posts/` and use its path from the website root, without `../`. You can also use an HTTPS image URL, such as your video's YouTube thumbnail. If no thumbnail is set, the preview uses the profile portrait. Images crop to a consistent landscape shape and stack above the text on phones.
+
 ## Publish with GitHub Pages
 
 1. Use the public repository **QuocAnhHo/quocanhho.github.io**.
