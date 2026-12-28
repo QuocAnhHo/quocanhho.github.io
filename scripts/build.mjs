@@ -1,9 +1,11 @@
 import { readFile, writeFile, mkdir, cp, readdir, rm } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { createHash } from 'node:crypto';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const out = path.join(root, 'dist');
+const styleVersion = createHash('sha256').update(await readFile(path.join(root, 'assets/styles.css'))).digest('hex').slice(0, 10);
 const readJson = async name => JSON.parse(await readFile(path.join(root, 'content', name), 'utf8'));
 const [profile, projects, research, teaching] = await Promise.all(['profile.json', 'projects.json', 'research.json', 'teaching.json'].map(readJson));
 const esc = text => String(text).replace(/[&<>"']/g, character => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[character]);
@@ -63,7 +65,7 @@ function layout(title, description, body, active, prefix = '') {
   <meta property="og:url" content="${profile.siteUrl}/${url}"><meta property="og:image" content="${profile.siteUrl}/assets/portrait.jpg">
   <link rel="canonical" href="${profile.siteUrl}/${url}">
   <link rel="icon" type="image/svg+xml" href="${prefix}assets/favicon.svg">
-  <link rel="stylesheet" href="${prefix}assets/styles.css">
+  <link rel="stylesheet" href="${prefix}assets/styles.css?v=${styleVersion}">
   <link rel="alternate" type="application/rss+xml" title="Quoc Anh Ho · Blog" href="${prefix}feed.xml">
   <script src="${prefix}assets/site.js" defer></script>
 </head>
